@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit - PH RELOADED v1.0.0"
+git branch -M main
+git remote add origin https://github.com/Tivith220/ph-reloaded.git
+git push -u origin main
